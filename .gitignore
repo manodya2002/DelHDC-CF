@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.json
+# never commit the dataset -- FVC2002 is not redistributable
+FVC*/
+DB*/
+*.tif
+*.tif.txt
